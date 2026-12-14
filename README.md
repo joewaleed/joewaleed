@@ -12,7 +12,6 @@
 
 - 🏢 **Enterprise & ERP:** Experienced with **SAP ABAP**, ALV Grid reporting, custom selection screens, and S/4HANA modules (SD, MM, DBM).
 - ⚙️ **Backend & Architecture:** Building scalable web APIs and desktop systems using **C#**, **ASP.NET Core**, **Entity Framework Core**, and **SQL Server**.
-- 🚀 **Currently Leading:** An 8-member senior graduation project team developing an end-to-end **Smart Parking Management System** (ASP.NET Core, SQL Server, ALPR AI, & Mobile).
 - 🎮 **Game Dev & Open Source:** Crafting 2D/3D indie games in **Godot (GDScript)** and maintaining custom Linux/mpv UI tweaks.
 
 ---
