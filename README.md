@@ -48,18 +48,18 @@
 ## 🌐 Connect with Me  
 
 <div align="center">
-  <a href="https://yousefwaleed.framer.website/">
+  <!-- <a href="https://yousefwaleed.framer.website/">
     <img src="https://img.shields.io/badge/Portfolio-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Portfolio" />
-  </a>
+  </a> -->
   <a href="https://www.linkedin.com/in/yousef-waleed-6555472a6/">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://discord.com/users/494954574289960960">
     <img src="https://img.shields.io/badge/Discord-%237289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
-  <a href="https://itch.io/">
+  <!-- <a href="https://itch.io/">
     <img src="https://img.shields.io/badge/Itch.io-%23FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" />
-  </a>
+  </a> -->
 </div>
 
 ---
